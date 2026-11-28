@@ -1,4 +1,4 @@
-# Camp Referrals Dashboard
+# OneHealth
 
 A small web page for reception staff to track people referred from health camps (Diabetes and Blood Pressure).
 
